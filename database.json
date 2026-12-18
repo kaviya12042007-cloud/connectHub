@@ -1,0 +1,13 @@
+{
+  "users": [
+    { "id": 1, "username": "kaviya", "password": "123456", "name": "Kaviya", "bio": "ConnectHub Founder | Salem, Tamil Nadu", "followers": 1200, "following": 180 },
+    { "id": 2, "username": "aarav", "password": "123456", "name": "Aarav Sharma", "bio": "Travel lover", "followers": 850, "following": 210 },
+    { "id": 3, "username": "sofia", "password": "123456", "name": "Sofia", "bio": "Nature vibes", "followers": 2300, "following": 150 },
+    { "id": 4, "username": "meera", "password": "123456", "name": "Meera", "bio": "Beach day!", "followers": 980, "following": 190 }
+  ],
+  "posts": [
+    { "id": 1, "username": "aarav", "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600", "caption": "Mountains are calling! 🏔️", "likes": 128 },
+    { "id": 2, "username": "sofia", "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600", "caption": "Nature vibes 🌿", "likes": 245 },
+    { "id": 3, "username": "meera", "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600", "caption": "Beach day! 🏖️", "likes": 189 }
+  ]
+}

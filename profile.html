@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ConnectHub - Profile</title>
+<link rel="stylesheet" href="feed.css">
+</head>
+<body>
+<div class="phone">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo">🌐 Connect<span>Hub</span></div>
+    <div onclick="logout()">Logout ⬅️</div>
+  </div>
+  <div class="profile-top">
+    <img class="profile-pic" src="https://i.pravatar.cc/150?img=47">
+    <div class="profile-stats">
+      <div><b id="postCount">12</b><br>Posts</div>
+      <div><b id="followerCount">1.2K</b><br>Followers</div>
+      <div><b id="followingCount">180</b><br>Following</div>
+    </div>
+  </div>
+
+  <div class="profile-info">
+    <h3 id="profileName">Kaviya</h3>
+    <p id="profileBio">ConnectHub Founder 💙 | Salem, Tamil Nadu<br>Connect • Share • Inspire ✨</p>
+    <div class="profile-buttons">
+      <button onclick="editProfile()">Edit Profile</button>
+      <button onclick="shareProfile()">Share Profile</button>
+    </div>
+  </div>
+
+  
+  <div class="profile-tabs">
+    <span>📷 Posts</span>
+    <span>🎬 Reels</span>
+    <span>🔖 Saved</span>
+  </div>
+
+  
+  <div class="explore-grid">
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400">
+    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400">
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400">
+    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400">
+    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400">
+  </div>
+
+  
+  <div class="bottom-nav">
+    <span onclick="window.location.href='feed.html'">🏠</span>
+    <span onclick="window.location.href='explore.html'">🔍</span>
+    <span>➕</span>
+    <span>🎬</span>
+    <span onclick="window.location.href='profile.html'">👤</span>
+  </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+h<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ConnectHub - Explore</title>
+<link rel="stylesheet" href="feed.css">
+</head>
+<body>
+<div class="phone">
+
+  
+  <div class="header">
+    <div class="logo">🌐 Connect<span>Hub</span></div>
+    <div>🔍</div>
+  </div>
+
+  
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="🔍 Search users, posts..." onkeyup="searchPosts()">
+  </div>
+
+  
+  <h3 style="padding:12px;">✨ Explore Posts</h3>
+  <div id="exploreGrid" class="explore-grid">
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" onclick="openPost(1)">
+    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400" onclick="openPost(2)">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400" onclick="openPost(3)">
+    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" onclick="openPost(4)">
+    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400" onclick="openPost(5)">
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400" onclick="openPost(6)">
+  </div>
+
+  
+  <h3 style="padding:12px;">👥 Suggested For You</h3>
+  <div id="suggestedUsers"></div>
+
+  
+  <div class="bottom-nav">
+    <span onclick="window.location.href='feed.html'">🏠</span>
+    <span onclick="window.location.href='explore.html'">🔍</span>
+    <span>➕</span>
+    <span>🎬</span>
+    <span onclick="window.location.href='profile.html'">👤</span>
+  </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

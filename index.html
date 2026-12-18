@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ConnectHub - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+<div class="login-card">
+  <div style="width:60px;height:60px;background:linear-gradient(90deg,#00d4ff,#7b2ff7);border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;margin:0 auto;color:white;">C</div>
+  <div class="logo">Connect<span>Hub</span></div>
+  <p class="tagline">Connect - Share - Inspire</p>
+
+  <h2>Welcome Back!</h2>
+  <p class="sub">Login to your account</p>
+
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <p id="msg"></p>
+  <button onclick="loginUser()">Log In</button>
+
+  <div class="divider">OR</div>
+
+  <h2>Create Account</h2>
+  <p class="sub">Join ConnectHub today</p>
+  <input type="text" id="newUsername" placeholder="New Username">
+  <input type="email" id="newEmail" placeholder="Email">
+  <input type="password" id="newPassword" placeholder="New Password">
+  <button class="signup-btn" onclick="registerUser()">Sign Up</button>
+
+  <p class="footer">Demo Login - kaviya / 123456</p>
+</div>
+<script src="auth.js"></script>
+</body>
+</html>

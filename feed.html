@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ConnectHub - Feed</title>
+<link rel="stylesheet" href="feed.css">
+</head>
+<body>
+<div class="phone">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo">🌐 Connect<span>Hub</span></div>
+    <div>🔔 💬</div>
+  </div>
+
+  
+  <div class="stories">
+    <div class="story"><img src="https://i.pravatar.cc/150?img=47"><p>You</p></div>
+    <div class="story"><img src="https://i.pravatar.cc/100?img=32"><p>aarav</p></div>
+    <div class="story"><img src="https://i.pravatar.cc/150?img=49"><p>sofia</p></div>
+    <div class="story"><img src="https://i.pravatar.cc/100?img=5"><p>meera</p></div>
+  </div>
+
+  
+  <div class="create-post">
+    <img src="https://i.pravatar.cc/100?img=47">
+    <input type="text" id="postCaption" placeholder="What's on your mind, Kaviya?">
+    <input type="file" id="postImage" accept="image/*"><br>
+     
+    <button onclick="createPost()">Post</button>
+  </div>
+
+  
+  <div id="postsContainer"></div>
+<div class="bottom-nav">
+    <span onclick="window.location.href='feed.html'">🏠</span>
+    <span onclick="window.location.href='explore.html'">🔍</span>
+    <span>➕</span>
+    <span>🎬</span>
+    <span onclick="window.location.href='profile.html'">👤</span>
+  </div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+  
+
+
+
+
+
+
+
+  
+
